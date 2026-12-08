@@ -7,6 +7,7 @@ plugins {
 
 kotlin {
     explicitApi()
+    jvmToolchain(libs.versions.jvm.toolchain.get().toInt())
 
     js {
         browser()
