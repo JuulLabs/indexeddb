@@ -6,7 +6,7 @@ on:
 
 jobs:
   deploy:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-java@v6
@@ -15,7 +15,7 @@ jobs:
           java-version: 27
       - uses: gradle/actions/setup-gradle@v6
 
-      - run: ./gradlew dokkaHtmlMultiModule
+      - run: ./gradlew :dokkaGenerateHtml
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: build/gh-pages
