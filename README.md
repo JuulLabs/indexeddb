@@ -221,6 +221,25 @@ dependencies {
 
 If you prefer to work with the raw JavaScript API instead of the `suspend`-type wrappers, replace the implementation with `com.juul.indexeddb:external:$version`.
 
+## Development
+
+The Java version used to build this project can optionally be managed via [SDKMAN!], as
+declared in the [`.sdkmanrc`] file. With [SDKMAN!] installed, the appropriate JDK can be
+installed and activated from the repository root by running:
+
+```shell
+sdk env install
+sdk env
+```
+
+> [!TIP]
+> Have [SDKMAN!] automatically use the SDK defined in [`.sdkmanrc`] when changing directories by
+> running `sdk config` then setting `sdkman_auto_env=true`.
+
+> [!NOTE]
+> If not using [SDKMAN!], be sure the JDK version specified in [`.sdkmanrc`] is installed, as Gradle
+> [toolchain automatic downloading is disabled] for this project.
+
 # License
 
 ```
@@ -263,5 +282,8 @@ limitations under the License.
 [//]: # (External references)
 [IndexedDB]: https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
 [Using IndexedDB]: https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
+[SDKMAN!]: https://sdkman.io/
+[`.sdkmanrc`]: .sdkmanrc
+[toolchain automatic downloading is disabled]: https://docs.gradle.org/current/userguide/toolchains.html#sub:disable_auto_provision
 [//]: # (Images)
 [badge-js]: http://img.shields.io/badge/platform-js-F8DB5D.svg?style=flat
